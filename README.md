@@ -1,16 +1,28 @@
-# React + Vite
+# Voice AI Reporting App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+An offline-first **React** web application designed around direct browser audio capture, automated speech-to-text transcription pipelines, resilient client-side persistence (`LocalForage`), and instant multi-format PDF report exports.
 
-Currently, two official plugins are available:
+## Core Capabilities
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **Direct Audio Capture & Upload Pipeline**: Captures audio reliably on both desktop and mobile browsers, streaming binary payloads directly to transcription services without relying on fragile native speech APIs.
+- **Offline-First Storage**: Persists drafts and session records locally using `LocalForage` backed by IndexedDB, syncing seamlessly with **Supabase**.
+- **Automated PDF Generation**: Produces styled, printable reports directly in the browser via `jsPDF`, `jspdf-autotable`, and `html2canvas`.
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Frontend**: React, Vite, Lucide Icons
+- **Persistence & Backend**: LocalForage (IndexedDB), Supabase
+- **Reporting**: `jsPDF`, `jspdf-autotable`, `html2canvas`
 
-## Expanding the Oxlint configuration
+## Local Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+```bash
+git clone https://github.com/DexTechV/voice-ai-reporting-app.git
+cd voice-ai-reporting-app
+npm install
+npm run dev
+```
+
+---
+
+Built and maintained by [DexTechV](https://github.com/DexTechV).
